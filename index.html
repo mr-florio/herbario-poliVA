@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herbario del Polideportivo de Villa Allende</title>
+  <style>
+    :root {
+      --bg: #f5f3ea;
+      --card: #fffdf8;
+      --text: #243024;
+      --muted: #5f6f5f;
+      --accent: #5a8f5a;
+      --accent-2: #dcebd7;
+      --border: #d9e2d2;
+      --shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5a8f5a, #88b788);
+      color: white;
+      padding: 56px 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+    }
+
+    header p {
+      margin: 12px 0 0;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    .intro {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px 20px 8px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 12px 20px 50px;
+    }
+
+    .plant-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      margin: 28px 0;
+      box-shadow: var(--shadow);
+    }
+
+    .plant-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 0;
+    }
+
+    .photo-wrap {
+      background: #eef5ea;
+      min-height: 340px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      max-height: 560px;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: #f3f3f3;
+    }
+
+    .content {
+      padding: 26px;
+    }
+
+    .content h2 {
+      margin: 0 0 12px;
+      font-size: 1.75rem;
+      color: #2f4f2f;
+    }
+
+    .scientific {
+      margin-top: -6px;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .summary {
+      background: var(--accent-2);
+      border-left: 5px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+
+    .summary strong {
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    .fact {
+      margin-top: 18px;
+      padding: 16px;
+      border: 1px dashed #b4c9ae;
+      border-radius: 14px;
+      background: #fbfff9;
+    }
+
+    .fact-title {
+      font-weight: bold;
+      color: #446b44;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 16px 20px 40px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 860px) {
+      .plant-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .photo-wrap {
+        min-height: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Herbario del Polideportivo de Villa Allende</h1>
+    <p>Por Felipe Florio</p>
+  </header>
+
+  <section class="intro">
+    <p>
+      ¡Soy Felipe! Y junto con mi papá, salí a investigar las plantas del Polideportivo de Villa Allende.
+      Me gusta saber de qué país es cada planta y algún dato curioso. 
+    </p>
+  </section>
+
+  <main>
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="01-abelia.png" alt="Felipe con una abelia en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Abelia</h2>
+          <p class="scientific">Abelia × grandiflora</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            La abelia es de China, y tiene flores blancas y rosadas en forma de campanita. es un arbusto ornamental muy usado en plazas y jardines. Tiene hojas pequeñas y brillantes,
+            flores blancas o rosadas en forma de campanita.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            La abelia que vemos en los parques no es una especie silvestre tal como aparece en la naturaleza, sino un híbrido creado en jardinería.
+            Es un buen ejemplo de cómo los seres humanos fueron seleccionando plantas por su belleza para decorar sus ciudades.
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="02-aguaribay.jpg" alt="Felipe con un aguaribay en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Aguaribay</h2>
+          <p class="scientific">Schinus molle</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            El aguaribay es un árbol sudamericano de copa amplia y ramas colgantes, que nos da mucha sombra. Es de países como Argentina, Perú y Bolivia, y resiste bien el calor y la sequía.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            Sus frutos rosados se llaman “pimienta rosa" y se pueden comer. 
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="03-salvia-roja.jpg" alt="Felipe con una salvia roja en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Salvia roja ornamental</h2>
+          <p class="scientific">Salvia microphylla</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            Esta salvia es un arbusto de flores rojas pequeñas, le gusta mucho a las abejas y a las mariposas. Es de México y de zonas de América Central.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            El nombre “Salvia” viene del latín <em>salvare</em>, que significa “curar”. Muchas especies de este género fueron valoradas desde la antigüedad
+            por sus usos medicinales, aunque esta variedad se cultiva sobre todo por su valor ornamental.
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="04-pasto-cola-de-zorro.jpg" alt="Felipe con un pasto cola de zorro en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Pasto cola de zorro</h2>
+          <p class="scientific">Pennisetum setaceum 'Rubrum'</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            Es una planta de África, y es divertida porque se mueve mucho con el viento.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            Se usa mucho para decorar espacio porque, por su movimiento, parece que estuviera viva.
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="05-santolina.jpg" alt="Felipe con una santolina en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Santolina</h2>
+          <p class="scientific">Santolina chamaecyparissus</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            La santolina es un arbusto bajo que proviene de la región mediterránea, especialmente del sur de Europa.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            Si la ponés dentro de cajones y armarios ahuyenta los insectos. 
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="06-salvia-mexicana.jpg" alt="Felipe con una salvia mexicana en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Salvia mexicana</h2>
+          <p class="scientific">Salvia leucantha</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            Esta planta tiene flores aterciopeladas y es de México.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            En jardinería es famosa por atraer polinizadores cuando muchas otras plantas ya terminaron su floración. Por eso ayuda a mantener actividad
+            de abejas y mariposas en épocas del año en que hay menos flores disponibles.
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="07-cassia-amarilla.jpg" alt="Felipe con una cassia amarilla en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Cassia amarilla</h2>
+          <p class="scientific">Senna corymbosa</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            La cassia amarilla es un arbusto o arbolito de flores amarillas muy luminosas. Es originaria de Sudamérica, incluyendo Argentina.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            Es familiar de plantas tan conocidas como los porotos, las arvejas y el algarrobo, y se puede comer.
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="plant-card">
+      <div class="plant-grid">
+        <div class="photo-wrap">
+          <img src="08-palo-borracho.jpg" alt="Felipe con un palo borracho en el polideportivo" />
+        </div>
+        <div class="content">
+          <h2>Palo borracho rosado</h2>
+          <p class="scientific">Ceiba speciosa</p>
+          <div class="summary">
+            <strong>Descripción:</strong>
+            El palo borracho es un árbol que puede almacenar agua en su interior.
+            Es de Argentina, Brasil y Paraguay. Tiene flores que hacen el paisaje mucho mas lindo.
+          </div>
+          <div class="fact">
+            <div class="fact-title">Dato curioso</div>
+            Sus frutos se usaban para rellenar almohadas, cojines y salvavidas. 
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    Herbario escolar realizado a partir de observaciones y fotografías tomadas en el Polideportivo de Villa Allende.
+  </footer>
+</body>
+</html>
